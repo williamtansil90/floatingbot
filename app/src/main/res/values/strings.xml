@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Floating Paste</string>
+    <string name="settings_title">Pengaturan Teks</string>
+    <string name="accessibility_service_label">Floating Paste Helper</string>
+    <string name="accessibility_service_description">Diperlukan untuk menempelkan teks ke aplikasi lain saat tombol floating ditekan.</string>
+
+    <string name="main_title">Floating Paste</string>
+    <string name="main_subtitle">Tempel teks cepat di atas aplikasi lain</string>
+    <string name="overlay_permission">Izin Overlay</string>
+    <string name="accessibility_permission">Izin Accessibility</string>
+    <string name="open_settings">Buka Pengaturan Teks</string>
+    <string name="start_floating">Mulai Floating</string>
+    <string name="stop_floating">Hentikan Floating</string>
+    <string name="status_granted">✓ Aktif</string>
+    <string name="status_denied">✗ Belum aktif</string>
+    <string name="overlay_already_granted">Izin overlay sudah diberikan</string>
+    <string name="permissions_required">Aktifkan izin overlay dan accessibility terlebih dahulu</string>
+    <string name="enable_accessibility_first">Aktifkan Accessibility Service di pengaturan</string>
+    <string name="paste_failed">Gagal paste. Tap kolom teks di app target, lalu coba lagi.</string>
+    <string name="settings_saved">Teks berhasil disimpan</string>
+    <string name="save">Simpan</string>
+
+    <string name="button_1_label">Tombol 1</string>
+    <string name="button_2_label">Tombol 2</string>
+    <string name="button_3_label">Tombol 3</string>
+    <string name="button_1_hint">Teks untuk tombol 1 (contoh: Hello)</string>
+    <string name="button_2_hint">Teks untuk tombol 2 (contoh: World)</string>
+    <string name="button_3_hint">Teks untuk tombol 3 (contoh: Good Night)</string>
+
+    <string name="notification_channel_name">Floating Overlay</string>
+    <string name="notification_title">Floating Paste aktif</string>
+    <string name="notification_text">Ketuk untuk buka aplikasi</string>
+    <string name="drag_hint">≡</string>
+</resources>

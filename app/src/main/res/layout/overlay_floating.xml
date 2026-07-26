@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/overlay_background"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="6dp">
+
+    <TextView
+        android:id="@+id/dragHandle"
+        android:layout_width="28dp"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="@string/drag_hint"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnPaste1"
+        style="@style/OverlayButton"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_marginStart="4dp"
+        android:minWidth="56dp"
+        android:text="Hello" />
+
+    <Button
+        android:id="@+id/btnPaste2"
+        style="@style/OverlayButton"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_marginStart="4dp"
+        android:minWidth="56dp"
+        android:text="World" />
+
+    <Button
+        android:id="@+id/btnPaste3"
+        style="@style/OverlayButton"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_marginStart="4dp"
+        android:minWidth="56dp"
+        android:text="Good Night" />
+
+    <ImageButton
+        android:id="@+id/btnSettings"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/overlay_settings_bg"
+        android:contentDescription="@string/settings_title"
+        android:padding="6dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_settings" />
+
+    <ImageButton
+        android:id="@+id/btnClose"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginStart="4dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Close"
+        android:padding="4dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_close" />
+
+</LinearLayout>
